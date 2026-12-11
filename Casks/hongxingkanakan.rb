@@ -3,10 +3,10 @@ cask "hongxingkanakan" do
   sha256 "8fe38e81cdbe9e7d38f53589e79042fe0a673520887789581e3708bca63c3958"
 
   # 下载地址：GitHub Releases 或官网直链
-  url "https://github.com/USERNAME/hongxingkanakan/releases/download/v#{version}/hongxingkanakan-#{version}.dmg"
+  url "https://github.com/SparkLeeGo/hongxingkanakan/releases/download/v#{version}/hongxingkanakan-#{version}.dmg"
   name "红星看看"
   desc "全格式文件查看器：图片 / 视频 / 音频 / PDF / Office / Markdown"
-  homepage "https://github.com/USERNAME/hongxingkanakan"
+  homepage "https://github.com/SparkLeeGo/hongxingkanakan"
 
   # 最低系统版本
   depends_on macos: ">= :sonoma"
