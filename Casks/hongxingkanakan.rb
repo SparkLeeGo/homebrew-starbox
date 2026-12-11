@@ -1,6 +1,6 @@
 cask "hongxingkanakan" do
   version "1.0.0"
-  sha256 "5fba2e751e92228d83467e6a92f80453578c4cb00384460f282ff2a3615b824f"
+  sha256 "d97f6926929fa4ac5c02020732bf32979e1ee01413cc3a6735446b7cc24cb2a3"
 
   # 下载地址：GitHub Releases 或官网直链
   url "https://github.com/SparkLeeGo/hongxingkanakan/releases/download/v#{version}/hongxingkanakan-#{version}.dmg"
